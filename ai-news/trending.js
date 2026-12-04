@@ -3,7 +3,7 @@ window.AI_NEWS_TRENDS = {
   "period": "November 23–29, 2026",
   "comparison": "Compared with November 16–22",
   "updated": "November 30, 2026",
-  "note": "Topic shares across 240 Hugging Face recommendations, compared with 223 previously. Unchanged attention-index-v1; 100 means unchanged share. Topics overlap. Platform attention is not all research, adoption or hiring.",
+  "note": "Topic shares across 240 Hugging Face recommendations, compared with 223 previously. An index of 100 means unchanged topic share. Topics may overlap. This platform sample does not measure all research, adoption or hiring.",
   "items": [
     {
       "label": "Vision & multimodality",
@@ -111,7 +111,7 @@ window.AI_NEWS_WEEKLY_FEATURE = {
     "Hiring / Talent"
   ],
   "title": "Reliability, efficiency and workplace evidence",
-  "summary": "November 23–29 combined governance changes, an optimization agreement and new tests of biological design and model reliability. The evidence supports closer attention to complete workflows, while selected customer interviews and a later job-board snapshot leave weekly employment direction unresolved.",
+  "summary": "November 23–29 combined governance changes, an optimization agreement and new tests of biological design and model reliability. The evidence points toward changes in complete workflows and the skills needed to supervise them, while broader effects on productivity and employment remain uncertain.",
   "coverAlt": "NVIDIA’s official newsroom identity.",
   "metrics": [
     {
@@ -123,8 +123,8 @@ window.AI_NEWS_WEEKLY_FEATURE = {
       "label": "agent & tool-use papers"
     },
     {
-      "value": "Watching",
-      "label": "weekly employer-ad comparison"
+      "value": "Not established",
+      "label": "weekly hiring trend"
     }
   ]
 };

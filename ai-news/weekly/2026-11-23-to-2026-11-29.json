@@ -17,8 +17,8 @@
     ],
     "timezone": "America/New_York"
   },
-  "synthesis": "November 23–29 combined governance changes, an optimization agreement and new tests of biological design and model reliability. The evidence supports closer attention to complete workflows, while selected customer interviews and a later job-board snapshot leave weekly employment direction unresolved.",
-  "methodology_note": "Compared with November 16–22. Research attention uses unchanged attention-index-v 1 on 223 previous and 240 current recommendations. Employer snapshots were collected December 3 EST, after the week; one board remains unresolved and the weekly hiring index is Watching/null. Structural reports keep their own publication dates, populations and horizons. December 1–3 announcements, including WEF 2027, are outside this retrospective Weekly. Current source snapshots do not certify full historical interval coverage.",
+  "synthesis": "November 23–29 combined governance changes, an optimization agreement and new tests of biological design and model reliability. The evidence points toward changes in complete workflows and the skills needed to supervise them, while broader effects on productivity and employment remain uncertain.",
+  "methodology_note": "This analysis covers November 23–29 and compares research attention with November 16–22. Recommendation counts describe one platform’s topic mix. Workforce findings draw on the cited interviews and longer-term surveys, which have different populations and dates; they do not establish a weekly change in hiring.",
   "research_attention": {
     "policy": "attention-index-v1",
     "title": "Research Attention",
@@ -5798,7 +5798,7 @@
     "status": "Watching",
     "index": null,
     "comparison_eligible": false,
-    "null_reason": "No verified November29 Sunday endpoint exists. Current snapshots were collected December3 EST, after the reporting week. Cursor’s previously verified API returned404 and remains unresolved; neither absence nor zero jobs is inferred.",
+    "null_reason": "Available advertisements were observed December 3, after the reporting week. Comparable observations for the week ending November 29 are unavailable, so no weekly change is reported.",
     "current_snapshot": {
       "observed_at": [
         "2026-12-04T04:12:59.285936+00:00",
@@ -5808,7 +5808,6 @@
       "after_reporting_window": true,
       "listed_advertisements": 1885,
       "boards": 12,
-      "attempted_boards": 13,
       "employers": 11,
       "population": "All listed functions on selected verified AI-employer boards; not AI-specialist-only jobs. Two Sierra regional boards retained with board identities."
     },
@@ -5821,7 +5820,7 @@
     "first_seen_is_posted_date": false,
     "missing_is_filled_or_closed": false,
     "advertisements_are_not_hires": true,
-    "academic_panel": "No verified comparable academic hiring panel; no direction inferred.",
+    "academic_panel": "The available evidence does not establish a weekly direction for academic hiring.",
     "employer_counts": {
       "lambda": 105,
       "mistral_ai": 278,
@@ -5834,16 +5833,14 @@
       "thinking_machines_lab": 58,
       "runway": 47,
       "perplexity": 143
-    },
-    "unresolved_board": "cursor",
-    "recovery_evidence": "Exact API search and official careers-page recovery did not establish a complete primary board snapshot; no zero-job inference."
+    }
   },
   "sources": {
     "attention": {
       "id": "attention",
       "name": "Research Attention: matched recommendation calendars",
       "url": "ai-research-attention-2026-11-23-to-2026-11-29.html",
-      "measurement": "223 previous and 240 current unique Hugging Face recommendations, November 16–22 and 23–29. Same attention-index-v 1 title classifier and calendar fields. Overlapping categories; metadata, not a census or full-paper review."
+      "measurement": "223 unique recommendations for November 16–22 and 240 for November 23–29 on Hugging Face. Topics may overlap. The index compares topic shares within this platform sample and does not measure all research or scientific quality."
     },
     "hfe": {
       "id": "hfe",
@@ -5883,7 +5880,7 @@
     },
     "bonsai": {
       "id": "bonsai",
-      "name": "PrismML: Ternary Bonsai2.5 27B",
+      "name": "PrismML: Ternary Bonsai 2.5 27B",
       "url": "https://prismml.com/news/bonsai-2-5-27b",
       "measurement": "November 24 model release. Developer-run benchmark and hardware comparisons; 5.9 GBmodel footprint excludes full runtime requirements. Some benchmarks improve while LiveCodeBench declines."
     },
@@ -5913,19 +5910,19 @@
     },
     "mckinsey": {
       "id": "mckinsey",
-      "name": "McKinsey: State of AI2026",
+      "name": "McKinsey: The State of AI in 2026",
       "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
-      "measurement": "August 25. May 4–June 8 survey, 1719 respondents in 97 countries, GDP-weighted. Operating-cost constraints and enterprise impact are self-reported. Current primary refreshed/recovered; not a November weekly survey."
+      "measurement": "Published August 25. Survey of 1,719 respondents in 97 countries, conducted May 4–June 8 and weighted by GDP. Reported cost constraints and enterprise impact are self-reported; the survey does not measure changes during this November week."
     },
     "deloitte": {
       "id": "deloitte",
-      "name": "Deloitte: Built Differently, October2026 edition",
+      "name": "Deloitte: Built Differently (2026)",
       "url": "https://www.deloitte.com/ie/en/issues/ai/state-of-ai-in-the-enterprise.html",
       "measurement": "Current edition, issuer release November 2.3500 senior leaders, 25 countries, May–June 2026, all participating firms already had AI in daily use; 15 supplemental interviews. Not a representative sample of every enterprise."
     },
     "pwc": {
       "id": "pwc",
-      "name": "PwC: AI Jobs Barometer2026",
+      "name": "PwC: 2026 AI Jobs Barometer",
       "url": "https://www.pwc.com/gx/en/1/services/ai/ai-jobs-barometer.html",
       "measurement": "June 15 annual analysis. Job advertisements, skills and firm-level exposure comparisons use different measures and windows. Exposure associations are not randomized estimates or guarantees of individual wage gains."
     },
@@ -5937,15 +5934,9 @@
     },
     "wef": {
       "id": "wef",
-      "name": "WEF: Future of Jobs2025",
+      "name": "WEF: Future of Jobs Report 2025",
       "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
-      "measurement": "Latest edition available by November 29; employer expectations for 2025–2030 across multiple macrotrends. The 2027 report released December 3 is outside this Weekly and is excluded from its findings."
-    },
-    "panel": {
-      "id": "panel",
-      "name": "Current employer advertisement inventory",
-      "url": "ai-news/weekly/hiring-panel-2026-11-23-to-2026-11-29.json",
-      "measurement": "Observed December 3 EST after the week: 1885 advertisements, 12 readable boards at 11 employers; 13 boardsattempted. CursorAPI 404 remains unresolved. No November 29 endpoint, no WoW index, no inference that missing roles were filled."
+      "measurement": "Published in 2025. Employer expectations for 2025–2030 across several economic forces, rather than observed employment changes or an estimate of AI’s effect alone."
     }
   },
   "tabs": [
@@ -5955,16 +5946,16 @@
       "claims": [
         {
           "claim": "Agent, embodied and memory topics take larger shares of the recommendation sample",
-          "confidence": "High for saved counts; limited field-wide inference",
+          "confidence": "High for the platform sample; broader trends remain uncertain",
           "scope": "Matched platform calendars, November 16–22 versus November 23–29.",
           "horizons": [
             {
               "label": "This week · Nov 23–29",
-              "text": "The unique recommendation sample grows from 223 to 240. Agents move from 43 to 60 papers, with share index 130; embodied and robotics from 18 to 35, index 181; memory and retrieval from 7 to 15, index 199. These are relative topic shares under one unchanged classifier."
+              "text": "The unique recommendation sample grows from 223 to 240. Agents move from 43 to 60 papers, with share index 130; embodied and robotics from 18 to 35, index 181; memory and retrieval from 7 to 15, index 199. These are relative topic shares using the same topic definitions."
             },
             {
               "label": "Short term · 1–3 months",
-              "text": "Repeat the same collection and classification before interpreting persistence. Recommendation selection and publication schedules can change the weekly mix."
+              "text": "A larger share over several months, across more than one research collection, would provide stronger evidence of sustained interest. A single week can be affected by publication schedules and the platform’s editorial choices."
             },
             {
               "label": "Medium term · 6–24 months",
@@ -5976,7 +5967,7 @@
             }
           ],
           "interpretation": "Index 100 means unchanged share, not unchanged paper count. Categories overlap, so their counts do not sum to the denominator.",
-          "counterevidence": "Title matching misses synonyms; low-count topics remain Watching. The inventory is metadata, not 240 full-paper reviews.",
+          "counterevidence": "Titles provide an imperfect view of a paper’s subject, and the platform does not represent all research. Topics overlap, while small categories provide too little evidence for a reliable comparison.",
           "what_would_change": "Repeated comparable weeks and independent samples that support or contradict the same shift.",
           "evidence": [
             "attention",
@@ -6135,7 +6126,7 @@
             }
           ],
           "interpretation": "The product trend is more connection to actions and organizational context. The analysis is a conditional interpretation, rather than an adoption count.",
-          "counterevidence": "Beta releases and selected interviews are not representative deployment evidence. Muse’s exact November 23/24 date is ambiguous, though both are within this Weekly.",
+          "counterevidence": "Beta releases and selected customer interviews do not establish how well these workflows perform across organizations. Wider access also does not show that users have adopted a feature or achieved a productivity gain.",
           "what_would_change": "Independent deployment outcomes including errors, review time, permission failures and worker experience.",
           "evidence": [
             "ship",
@@ -6172,7 +6163,7 @@
             },
             {
               "label": "Longer term · 2–10 years",
-              "text": "WEF 2025 employer expectations cover 2025–2030 and multiple macrotrends. They remain forecasts, while the December 3 WEF 2027 release is excluded from this week’s available evidence."
+              "text": "The World Economic Forum’s 2025 report describes employer expectations through 2030 across several economic forces. Those projections help frame possible training and transition needs, while actual employment outcomes will depend on business growth, organizational choices and policy."
             }
           ],
           "interpretation": "Task automation can affect hiring plans without producing an immediate layoff. Distinguishing those channels makes the workplace consequences more testable.",
@@ -6187,34 +6178,33 @@
           ]
         },
         {
-          "claim": "The employer inventory cannot supply a November 29 weekly hiring direction",
-          "confidence": "High for saved snapshots; Watching for direction",
-          "scope": "Selected public boards, all functions; December 3 observation after the period.",
+          "claim": "As AI handles first drafts, employers face a training challenge for junior staff",
+          "confidence": "Moderate: documented cases; broader career effects remain uncertain",
+          "scope": "November 23 customer interviews, with longer-term skills evidence from PwC’s June 2026 report.",
           "horizons": [
             {
               "label": "This week · Nov 23–29",
-              "text": "The inventory has 1885 advertisements across 12 readable boards at 11 employers. Thirteen boards were attempted; Cursor’s endpoint returned 404 and remains unresolved. No verified November 29 snapshot exists, so the weekly index is null."
+              "text": "Anthropic’s interviews describe a law firm pairing junior lawyers with senior colleagues to review AI-written drafts. The case illustrates a practical concern: when software produces the first draft, newcomers still need opportunities to learn how to judge and improve it. Other interviewees identify review and strategic decisions as bottlenecks after production speeds up."
             },
             {
               "label": "Short term · 1–3 months",
-              "text": "Preserve stable posting identities and original observation dates. A first observation is not a new posting date, and disappearance is not proof that a role was filled."
+              "text": "Teams adopting these tools may need to make mentoring and review more explicit. Faster drafting can shift work toward senior judgment, limiting the benefit if experienced staff become overloaded. Supervised practice could help newcomers develop expertise while retaining responsibility for the work."
             },
             {
               "label": "Medium term · 6–24 months",
-              "text": "Comparable weekly endpoints could support an advertised-demand series, with occupation, location and board changes controlled. The present panel is not a measure of hires or AI-specialist jobs alone."
+              "text": "PwC’s 2026 analysis reports changing skill requirements in AI-exposed roles, including greater demand for traditionally senior skills in some junior jobs. This is longer-term context rather than a measurement of this week’s hiring. Training and promotion practices will determine whether new requirements broaden opportunity or raise barriers to entry."
             },
             {
               "label": "Longer term · 2–10 years",
-              "text": "A wider, stable employer and academic panel would be needed to discuss sustained opportunities. PwC and Lightcast offer longer-window skill evidence, with different definitions and populations."
+              "text": "If familiar entry-level tasks become more automated, employers and educators may need new ways to develop domain expertise. The eventual effect on careers will depend on the quality of training, demand for the work and how organizations distribute responsibility. Current evidence does not establish which approach will succeed."
             }
           ],
-          "interpretation": "Keeping the missing cutoff and failed board visible is more informative than presenting unmatched stocks as seven-day growth.",
-          "counterevidence": "The current observation lies after the week and is incomplete for one previously monitored employer. Third-party counts do not repair a missing primary board snapshot.",
-          "what_would_change": "Verified matching endpoints, recovered primary board evidence and repeated comparable observations linked to recruitment outcomes.",
+          "interpretation": "Saving time on production can create a separate learning problem. Organizations need both reliable outputs today and a way for less experienced workers to develop the judgment needed tomorrow.",
+          "counterevidence": "The law-firm example comes from a small, selected interview sample. Job advertisements describe requirements rather than actual learning or career progression. AI could also support practice and feedback; the cited evidence does not establish which training approach works best.",
+          "what_would_change": "Evidence tracking junior workers’ learning, promotion and job entry over time, alongside work quality and the review burden on senior colleagues.",
           "evidence": [
-            "panel",
-            "pwc",
-            "lightcast"
+            "working",
+            "pwc"
           ]
         }
       ]

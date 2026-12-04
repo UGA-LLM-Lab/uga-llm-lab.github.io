@@ -11,7 +11,7 @@ window.AI_NEWS_MONTH_DATA["2026-11"] = {
       "image": {
         "src": "ai-news/2026-11/images/nvidia-weekly-nov23-official.jpg",
         "alt": "NVIDIA’s official newsroom identity.",
-        "caption": "Source: NVIDIA Newsroom. Official company artwork, separate from the generated Weekly Instagram poster."
+        "caption": "Source: NVIDIA Newsroom. Official company artwork."
       },
       "content": [
         {
@@ -22,7 +22,7 @@ window.AI_NEWS_MONTH_DATA["2026-11"] = {
           "type": "figure",
           "src": "ai-news/2026-11/images/ai-weekly-november-23-29-2026.png",
           "alt": "AI Weekly, November 23–29, 2026: NVIDIA reinstatement, Amazon–Decart agreement, protein-design experiments, Humanity’s First Exam and New York chatbot-toy legislation.",
-          "caption": "UGA LLM Lab · AI Weekly · November 23–29, 2026. Entirely generated editorial poster with conceptual illustrations; the source hero is separate."
+          "caption": "UGA LLM Lab · AI Weekly · November 23–29, 2026. Conceptual illustrations created with AI for UGA LLM Lab."
         },
         {
           "type": "heading",
