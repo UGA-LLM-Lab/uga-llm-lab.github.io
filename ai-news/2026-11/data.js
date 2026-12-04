@@ -704,7 +704,7 @@ window.AI_NEWS_MONTH_DATA["2026-11"] = {
         },
         {
           "type": "paragraph",
-          "text": "The flagship model card identifies an MIT license and provides several weight variants, including FP8, BF16 and GGUF repositories. The smaller model has its own license terms; users should read those rather than apply the flagship’s license to the whole family. Public weights allow inspection and deployment under those terms, while a hosted product or API is a separate access route."
+          "text": "The flagship model card identifies an MIT license and provides several weight variants, including FP8, BF16 and GGUF repositories. The smaller 37B model uses the Noncommercial License 1.0, so the flagship’s MIT license does not apply to the whole family. Public weights allow inspection and deployment under those terms, while a hosted product or API is a separate access route."
         },
         {
           "type": "paragraph",

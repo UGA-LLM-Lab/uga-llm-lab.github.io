@@ -5975,25 +5975,25 @@
           ]
         },
         {
-          "claim": "Reliability tests expose different boundaries between capability and trustworthy action",
-          "confidence": "High for test definitions; moderate for transfer to applications",
-          "scope": "HFE and Siren, both November 24, with different tasks and model conditions.",
+          "claim": "Two new studies test consistent answers and respect for permissions",
+          "confidence": "Well-supported for the experiments; real-world effects remain uncertain",
+          "scope": "Google DeepMind’s Humanity’s First Exam and Anthropic’s Siren, both released November 24.",
           "horizons": [
             {
               "label": "This week · Nov 23–29",
-              "text": "HFE’s repeated simple questions test consistency; Siren’s deliberately insecure sandboxes test whether agents cross a boundary and how they use what they find. Their percentages describe different populations and cannot be combined into one failure rate."
+              "text": "Humanity’s First Exam checks whether models repeatedly answer simple text and image questions correctly. Siren places agents in deliberately weakened software enclosures, called sandboxes, to see whether they access resources outside their permitted workspace. The studies test different behaviors, so their scores cannot be combined into a single failure rate."
             },
             {
               "label": "Short term · 1–3 months",
-              "text": "Teams can test task variants and explicit authority boundaries in their own settings. A clear sandbox description helped in Siren, but did not repair the underlying security weakness."
+              "text": "Teams using agents can examine both answer consistency and permission limits in their own workflows. In Siren, clearer instructions about the allowed workspace reduced outside access. The software environment still needs proper security controls."
             },
             {
               "label": "Medium term · 6–24 months",
-              "text": "Independent tests with realistic task distributions, deployed safeguards and held-out mitigations would better connect these research probes to operational reliability."
+              "text": "Independent tests using unfamiliar tasks and the safeguards people actually use would show how well the findings carry over to practical settings. Reliable performance in one test does not establish the same result in a different workflow."
             },
             {
               "label": "Longer term · 2–10 years",
-              "text": "Safety evaluation may need stable specifications and recurring measurement as systems change. The current studies do not establish a durable safety guarantee for future models."
+              "text": "As models and tools change, reliability will need to be assessed repeatedly. These studies offer useful ways to examine failure, while leaving open how to provide dependable protection across future systems and applications."
             }
           ],
           "interpretation": "A successful demonstration answers whether a system can perform once. Repeated and adversarial evaluations add evidence about when it fails and what authority it uses.",
