@@ -1,0 +1,54 @@
+{
+  "title": "Employer advertisement panel",
+  "period": [
+    "2026-11-23",
+    "2026-11-29"
+  ],
+  "comparison": [
+    "2026-11-16",
+    "2026-11-22"
+  ],
+  "timezone": "America/New_York",
+  "status": "Watching",
+  "index": null,
+  "comparison_eligible": false,
+  "null_reason": "No verified November29 Sunday endpoint exists. Current snapshots were collected December3 EST, after the reporting week. Cursor’s previously verified API returned404 and remains unresolved; neither absence nor zero jobs is inferred.",
+  "current_snapshot": {
+    "observed_at": [
+      "2026-12-04T04:12:59.285936+00:00",
+      "2026-12-04T04:13:00.315895+00:00"
+    ],
+    "editorial_observation_day": "2026-12-03",
+    "after_reporting_window": true,
+    "listed_advertisements": 1885,
+    "boards": 12,
+    "attempted_boards": 13,
+    "employers": 11,
+    "population": "All listed functions on selected verified AI-employer boards; not AI-specialist-only jobs. Two Sierra regional boards retained with board identities."
+  },
+  "previous_sunday_snapshot": {
+    "date": "2026-11-22",
+    "source": "2026-11-17_22/hiring/normalized-observations.jsonl",
+    "not_a_matched_comparison_without_current_endpoint": true
+  },
+  "no_matched_weekly_change": true,
+  "first_seen_is_posted_date": false,
+  "missing_is_filled_or_closed": false,
+  "advertisements_are_not_hires": true,
+  "academic_panel": "No verified comparable academic hiring panel; no direction inferred.",
+  "employer_counts": {
+    "lambda": 105,
+    "mistral_ai": 278,
+    "fireworks_ai": 103,
+    "cohere": 113,
+    "anthropic": 648,
+    "sierra": 210,
+    "skild_ai": 56,
+    "cognition": 124,
+    "thinking_machines_lab": 58,
+    "runway": 47,
+    "perplexity": 143
+  },
+  "unresolved_board": "cursor",
+  "recovery_evidence": "Exact API search and official careers-page recovery did not establish a complete primary board snapshot; no zero-job inference."
+}

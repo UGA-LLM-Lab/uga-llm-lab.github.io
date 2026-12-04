@@ -1,125 +1,125 @@
 window.AI_NEWS_TRENDS = {
   "title": "Research Attention",
-  "period": "November 9–15, 2026",
-  "comparison": "Compared with November 2–8",
-  "updated": "November 16, 2026",
-  "note": "Topic shares across 167 Hugging Face recommendations, compared with 206 previously. Unchanged attention-index-v1; 100 means unchanged share. Topics overlap. Platform attention is not all research, adoption or hiring.",
+  "period": "November 23–29, 2026",
+  "comparison": "Compared with November 16–22",
+  "updated": "November 30, 2026",
+  "note": "Topic shares across 240 Hugging Face recommendations, compared with 223 previously. Unchanged attention-index-v1; 100 means unchanged share. Topics overlap. Platform attention is not all research, adoption or hiring.",
   "items": [
     {
-      "label": "Agents & tool use",
-      "index": 75,
-      "share": 23.4,
-      "count": 39,
-      "direction": "down",
-      "state": "Falling"
+      "label": "Vision & multimodality",
+      "index": 111,
+      "share": 33.3,
+      "count": 80,
+      "direction": "up",
+      "state": "Rising"
     },
     {
-      "label": "Vision & multimodality",
-      "index": 70,
-      "share": 19.8,
-      "count": 33,
-      "direction": "down",
-      "state": "Falling"
+      "label": "Agents & tool use",
+      "index": 130,
+      "share": 25.0,
+      "count": 60,
+      "direction": "up",
+      "state": "Rising"
     },
     {
       "label": "Evaluation & verification",
-      "index": 145,
+      "index": 110,
       "share": 16.2,
-      "count": 27,
+      "count": 39,
+      "direction": "up",
+      "state": "Rising"
+    },
+    {
+      "label": "Robotics & embodied AI",
+      "index": 181,
+      "share": 14.6,
+      "count": 35,
       "direction": "up",
       "state": "Rising"
     },
     {
       "label": "Efficiency & inference",
-      "index": 90,
-      "share": 14.4,
+      "index": 101,
+      "share": 10.0,
       "count": 24,
-      "direction": "down",
-      "state": "Falling"
-    },
-    {
-      "label": "Robotics & embodied AI",
-      "index": 110,
-      "share": 9.6,
-      "count": 16,
-      "direction": "up",
-      "state": "Rising"
+      "direction": "flat",
+      "state": "Broadly stable"
     },
     {
       "label": "Coding & software",
-      "index": 154,
-      "share": 6.0,
-      "count": 10,
+      "index": 99,
+      "share": 6.7,
+      "count": 16,
+      "direction": "flat",
+      "state": "Broadly stable"
+    },
+    {
+      "label": "Memory & context",
+      "index": 199,
+      "share": 6.2,
+      "count": 15,
       "direction": "up",
       "state": "Rising"
     },
     {
-      "label": "Memory & context",
-      "index": 123,
-      "share": 4.8,
-      "count": 8,
+      "label": "Self-improvement & evolution",
+      "index": 223,
+      "share": 5.0,
+      "count": 12,
+      "direction": "up",
+      "state": "Rising"
+    },
+    {
+      "label": "Reasoning & mathematics",
+      "index": 119,
+      "share": 3.8,
+      "count": 9,
       "direction": "up",
       "state": "Rising"
     },
     {
       "label": "Safety & reliability",
-      "index": null,
-      "share": 3.6,
-      "count": 6,
-      "direction": "watch",
-      "state": "Watching"
-    },
-    {
-      "label": "Reasoning & mathematics",
-      "index": 51,
-      "share": 3.0,
-      "count": 5,
-      "direction": "down",
-      "state": "Falling"
-    },
-    {
-      "label": "Self-improvement & evolution",
-      "index": 56,
-      "share": 3.0,
-      "count": 5,
-      "direction": "down",
-      "state": "Falling"
+      "index": 139,
+      "share": 3.8,
+      "count": 9,
+      "direction": "up",
+      "state": "Rising"
     },
     {
       "label": "Biology & medicine",
       "index": null,
-      "share": 1.8,
-      "count": 3,
+      "share": 1.7,
+      "count": 4,
       "direction": "watch",
       "state": "Watching"
     },
     {
       "label": "Speech & audio",
       "index": null,
-      "share": 0.0,
-      "count": 0,
+      "share": 0.4,
+      "count": 1,
       "direction": "watch",
       "state": "Watching"
     }
   ]
 };
 window.AI_NEWS_WEEKLY_FEATURE = {
-  "analysisId": "2026-11-09-to-2026-11-15",
+  "analysisId": "2026-11-23-to-2026-11-29",
   "sections": [
     "Research",
     "Industry",
     "Hiring / Talent"
   ],
-  "title": "Checked research, model choices and workforce evidence",
-  "summary": "November 9–15 brought new model choices, machine-checked software proofs, cell-specific biological prediction and an interim leadership transition at NVIDIA. Their practical effects depend on access, verification and workflow costs; employment forecasts remain distinct from observed jobs and advertisements.",
-  "coverAlt": "Anthropic’s official artwork for Claude Fable 5.2 and Claude Mythos 5.2",
+  "title": "Reliability, efficiency and workplace evidence",
+  "summary": "November 23–29 combined governance changes, an optimization agreement and new tests of biological design and model reliability. The evidence supports closer attention to complete workflows, while selected customer interviews and a later job-board snapshot leave weekly employment direction unresolved.",
+  "coverAlt": "NVIDIA’s official newsroom identity.",
   "metrics": [
     {
-      "value": "167",
+      "value": "240",
       "label": "recommendations sampled"
     },
     {
-      "value": "39",
+      "value": "60",
       "label": "agent & tool-use papers"
     },
     {

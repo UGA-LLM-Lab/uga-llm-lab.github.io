@@ -2,6 +2,121 @@ window.AI_NEWS_MONTH_DATA["2026-11"] = {
   "label": "November 2026",
   "articles": [
     {
+      "slug": "weekly-ai-november-23-29",
+      "category": "AI Weekly",
+      "sortDate": "2026-11-30",
+      "dateLabel": "November 23–29, 2026",
+      "title": "AI Weekly: Governance, laboratory evidence and reliability",
+      "summary": "November 23–29: NVIDIA reinstates Jensen Huang, Amazon signs a Decart technology agreement, GPT protein designs reach laboratory tests, DeepMind tests reliable answers, and New York signs a chatbot-toy pause.",
+      "image": {
+        "src": "ai-news/2026-11/images/nvidia-weekly-nov23-official.jpg",
+        "alt": "NVIDIA’s official newsroom identity.",
+        "caption": "Source: NVIDIA Newsroom. Official company artwork, separate from the generated Weekly Instagram poster."
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "AI Weekly covers November 23–29, 2026. Governance decisions, an optimization agreement, laboratory protein results, a reliability benchmark and children’s toy legislation each changed what needs to be checked before AI claims become practical conclusions."
+        },
+        {
+          "type": "figure",
+          "src": "ai-news/2026-11/images/ai-weekly-november-23-29-2026.png",
+          "alt": "AI Weekly, November 23–29, 2026: NVIDIA reinstatement, Amazon–Decart agreement, protein-design experiments, Humanity’s First Exam and New York chatbot-toy legislation.",
+          "caption": "UGA LLM Lab · AI Weekly · November 23–29, 2026. Entirely generated editorial poster with conceptual illustrations; the source hero is separate."
+        },
+        {
+          "type": "heading",
+          "text": "1. NVIDIA reinstates Jensen Huang while the independent inquiry continues"
+        },
+        {
+          "type": "paragraph",
+          "text": "NVIDIA’s board reinstated Jensen Huang as president, chief executive and a director on November 23, effective immediately. The unanimous decision follows his earlier resignation and Colette Kress’s interim appointment. Kress continues as chief financial officer, and Harvey Jones remains board chair. The board says it consulted senior levels of the US government and is confident in Huang’s return; that is its stated assessment, rather than an independent finding published with the announcement."
+        },
+        {
+          "type": "paragraph",
+          "text": "The independent directors’ investigation remains open, and NVIDIA says it will cooperate with government inquiries. The company also describes a new board committee for national-security and export-control oversight and a search for a chief compliance officer. Reinstatement therefore does not mean that the investigation has concluded or that all governance questions have been resolved. The concrete change is restored executive authority, with operational continuity and the effectiveness of the new oversight arrangements still requiring subsequent evidence."
+        },
+        {
+          "type": "heading",
+          "text": "2. Amazon signs an agreement for Decart’s optimization technology and team"
+        },
+        {
+          "type": "paragraph",
+          "text": "Amazon announced a signed agreement on November 23 to purchase the technology behind the Decart Optimization Stack and bring its co-founders and research and engineering team into Amazon. The companies have worked together since 2025 on performance optimization for Trainium. The stated aim is to improve inference and custom-silicon efficiency through coordinated changes across hardware and software. Amazon’s announcement does not disclose a transaction price."
+        },
+        {
+          "type": "paragraph",
+          "text": "The agreement remains subject to closing conditions, including regulatory clearance. It is therefore a more concrete milestone than earlier acquisition talks, but it is not a completed transaction. The company’s projected speed, cost and model benefits are forward-looking, rather than measured customer outcomes of the integration. The deal highlights the value of optimization expertise alongside computing capacity: realizing that value will depend on retaining the team, integrating the technology and demonstrating gains on specified workloads."
+        },
+        {
+          "type": "heading",
+          "text": "3. GPT-generated protein designs produce laboratory binding results"
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI and Onava reported laboratory tests on November 24 in which 35 of 322 manufactured minibinders attached to their intended targets, with at least one hit for each of five targets. A pre-release GPT-6.2 generated protein backbones. Specialized models then proposed sequences and helped filter and rank candidates before physical testing. The laboratory result belongs to that complete workflow, rather than to an unaided model producing finished medicines."
+        },
+        {
+          "type": "paragraph",
+          "text": "The initial screen tested binding at one micromolar, and hit rates differed substantially across targets. Follow-up measurements characterized selected binders, while other experiments examined sequence design and antibody-loop changes. These are useful early tests of molecular design, but binding does not establish biological function, specificity, developability, safety or efficacy in people. The research contribution is evidence that a general-purpose model can participate in a design-and-test pipeline, with specialist tools and experiments retaining essential roles."
+        },
+        {
+          "type": "heading",
+          "text": "4. Humanity’s First Exam tests consistent success on simple questions"
+        },
+        {
+          "type": "paragraph",
+          "text": "Google DeepMind introduced Humanity’s First Exam on November 24, grouping 544 text and image prompts into 136 families of four related questions. The technical report evaluates eighteen models with repeated attempts. Its measures distinguish obtaining a correct answer at least once from answering consistently across retries and small variations. A deliberately selected set of weaknesses is useful for stress testing, but is not a representative sample of everyday assistant use."
+        },
+        {
+          "type": "paragraph",
+          "text": "The top five models scored roughly 96–98% on single-attempt accuracy while averaging 85.8% on the stricter family-consistency measure. Visual perception accounted for most errors in the report. These rates apply to the chosen prompts, grading and model settings; they are not deployment failure probabilities. DeepMind released a 112-prompt public subset and retained 432 prompts privately. The practical lesson is to test repeatability and related cases alongside impressive one-off demonstrations, while checking whether the test resembles the intended task."
+        },
+        {
+          "type": "heading",
+          "text": "5. New York signs a five-year pause on AI chatbot toys"
+        },
+        {
+          "type": "paragraph",
+          "text": "New York Governor Kathy Hochul signed a five-year moratorium on manufacturing, distributing and selling toys with embedded or integrated AI chatbots on November 24. The law takes effect ninety days after signing. That delay means the announcement is not an immediate ban during the current holiday shopping season. The measure targets conversational AI integrated into toys, rather than every electronic toy or every use of AI."
+        },
+        {
+          "type": "paragraph",
+          "text": "The state’s announcement cites concerns about inappropriate conversations, weak parental controls and collection of children’s information. Those are the state’s account of the evidence motivating the measure, not a measured harm rate for every product. Violations can carry civil penalties of up to $15,000 per day for each violation. The next milestones are the effective restrictions and enforcement; the broader policy question is how to evaluate a persistent conversational service when it is embodied in a product marketed to children."
+        }
+      ],
+      "sources": [
+        {
+          "label": "NVIDIA reinstates Jensen Huang while the independent inquiry continues",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+        },
+        {
+          "label": "Amazon signs an agreement for Decart’s optimization technology and team",
+          "url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization"
+        },
+        {
+          "label": "GPT-generated protein designs produce laboratory binding results",
+          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
+        },
+        {
+          "label": "Humanity’s First Exam tests consistent success on simple questions",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/"
+        },
+        {
+          "label": "New York signs a five-year pause on AI chatbot toys",
+          "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+        },
+        {
+          "label": "Protein-design preprint: pipeline, experiments and limitations",
+          "url": "https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf"
+        },
+        {
+          "label": "Humanity’s First Exam: complete technical report",
+          "url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf"
+        }
+      ]
+    },
+    {
       "slug": "anthropic-frontier-training-delay-pacing-proposal",
       "category": "Policy · AI Governance",
       "sortDate": "2026-11-30",

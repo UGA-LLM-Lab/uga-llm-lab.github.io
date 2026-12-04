@@ -1,0 +1,13 @@
+topic,previous_count,current_count,previous_denominator,current_denominator,previous_share_percent,current_share_percent,index,state
+Agents & tool use,43,60,223,240,19.282511210762333,25.0,130,Rising
+Speech & audio,2,1,223,240,0.8968609865470852,0.4166666666666667,,Watching
+Biology & medicine,7,4,223,240,3.1390134529147984,1.6666666666666667,,Watching
+Coding & software,15,16,223,240,6.726457399103139,6.666666666666667,99,Broadly stable
+Efficiency & inference,22,24,223,240,9.865470852017937,10.0,101,Broadly stable
+Robotics & embodied AI,18,35,223,240,8.071748878923767,14.583333333333334,181,Rising
+Evaluation & verification,33,39,223,240,14.798206278026905,16.25,110,Rising
+Memory & context,7,15,223,240,3.1390134529147984,6.25,199,Rising
+Vision & multimodality,67,80,223,240,30.044843049327355,33.333333333333336,111,Rising
+Reasoning & mathematics,7,9,223,240,3.1390134529147984,3.75,119,Rising
+Safety & reliability,6,9,223,240,2.690582959641256,3.75,139,Rising
+Self-improvement & evolution,5,12,223,240,2.242152466367713,5.0,223,Rising
