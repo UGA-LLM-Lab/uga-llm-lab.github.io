@@ -51,6 +51,7 @@ window.AI_NEWS_CATALOG = {
     }
   ],
   months: [
+    {id: "2026-12", label: "December 2026", data: "ai-news/2026-12/data.js"},
     {
       id: "2026-11",
       label: "November 2026",
