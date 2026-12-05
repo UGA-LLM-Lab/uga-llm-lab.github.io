@@ -2,6 +2,357 @@ window.AI_NEWS_MONTH_DATA["2026-12"] = {
   "label": "December 2026",
   "articles": [
     {
+      "slug": "anthropic-publishes-pretraining-loss-curve",
+      "category": "Research · AI Evaluation",
+      "sortDate": "2026-12-04",
+      "dateLabel": "December 4, 2026",
+      "title": "Anthropic publishes its pretraining loss curve and argues for broader safety tests",
+      "summary": "The company shared how its models’ prediction errors changed over time. The comparison with OpenAI illustrates why better pretraining scores and stronger performance after post-training can advance at different rates.",
+      "image": {
+        "src": "ai-news/2026-12/images/anthropic-pretraining-loss-curve.png",
+        "alt": "Anthropic and OpenAI time series showing falling pretraining loss on each lab’s own code dataset.",
+        "caption": "Source: Anthropic. Each lab measures loss on a different dataset and scale."
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Anthropic published a time series of pretraining loss for its models on December 4. Chief Science Officer Jared Kaplan presented it alongside a series OpenAI published in November, then used both to ask what evidence labs should track as their systems become more capable. His proposal combines pretraining loss, direct capability tests and independent evaluation of models used internally."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pretraining loss measures how much error a model makes when predicting text. Each lab reports how its own models performed on an internal code dataset. Lower loss indicates better prediction on that dataset, and the curves show how the measure has improved across generations. The laboratories use different datasets and units, so the heights of the two lines cannot establish which lab has the stronger model."
+        },
+        {
+          "type": "heading",
+          "text": "What pretraining loss misses"
+        },
+        {
+          "type": "paragraph",
+          "text": "Researchers can measure loss before reinforcement learning, when a lab is still deciding how to train and evaluate a system. That makes it an early signal. It can also keep reflecting progress after individual capability tests become too easy to distinguish top models. But later training can improve reasoning or other skills substantially while leaving this particular measurement almost unchanged."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kaplan illustrates the difference with three generations of Claude Sonnet. Claude 3.5, 3.6 and 3.7 Sonnet had nearly identical pretraining losses, while their scores on Anthropic’s version of the Epoch Capabilities Index rose from 130 to 133 and then 140. Anthropic reports a similar separation for OpenAI models. GPT-4.5 had lower pretraining loss than o3 on OpenAI’s chart, while o3 scored higher on Anthropic’s capability index."
+        },
+        {
+          "type": "paragraph",
+          "text": "That index aggregates several benchmarks and has limitations of its own. Anthropic evaluated Claude at its best internal settings and used public settings for OpenAI models. Some of the tests have also become too easy for leading models. The examples show why the two measures can disagree. The settings and benchmark mix limit what the resulting scores tell readers about relative performance across companies."
+        },
+        {
+          "type": "heading",
+          "text": "Where independent evaluation fits"
+        },
+        {
+          "type": "paragraph",
+          "text": "The comparison also relies on different model dates. Anthropic generally places Claude models at their internal release, which can precede public availability. Some early points come from near-final checkpoints. Those choices are useful context for interpreting the pace shown on the chart."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kaplan argues that any agreement to slow development at specified capability levels would need several measures. A limit tied only to pretraining could steer investment toward post-training, even when the resulting system becomes more capable. The article proposes assessing what models can do on practical tasks and giving independent evaluators enough access to check measurements and examine internal systems that outside researchers cannot test."
+        },
+        {
+          "type": "paragraph",
+          "text": "The new disclosure gives researchers a second company’s historical series to study and makes it possible to compare patterns of progress within each lab. Kaplan’s article offers a proposal for how labs could use this information. The question it leaves open is which measurements would reliably flag new risks early enough for developers to investigate them."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Anthropic: pretraining loss series and evaluation proposal",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "label": "OpenAI: its November pretraining loss series and pacing proposal",
+          "url": "https://openai.com/index/perplexity-and-intelligence/"
+        }
+      ]
+    },
+    {
+      "slug": "neurips-2026-review-process-reports",
+      "category": "Research · Scientific Publishing",
+      "sortDate": "2026-12-04",
+      "dateLabel": "December 4, 2026",
+      "title": "NeurIPS reports a 42% jump in main-track submissions and details its review changes",
+      "summary": "Conference chairs published peer-review reports covering the main and specialist tracks, including how they handled reviewer demand, citation checks and an opt-in experiment with AI-assisted reviewing.",
+      "image": {
+        "src": "ai-news/2026-12/images/neurips-evaluations-submission-statistics.png",
+        "alt": "NeurIPS chart showing paper outcomes by contribution type for the Evaluations and Datasets track.",
+        "caption": "Source: NeurIPS. Outcomes across 3,757 valid Evaluations & Datasets submissions."
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "NeurIPS organizers published reports on December 4 detailing how the conference reviewed papers for its 2026 program. The main track received 30,709 valid submissions, up from 21,575 in 2025, an increase of about 42%. It accepted 7,899 papers, or 25.7% of valid submissions. The final breakdown was 7,495 posters, 292 spotlight presentations and 112 oral presentations."
+        },
+        {
+          "type": "paragraph",
+          "text": "The main-track chairs recruited 30,851 reviewers, supported by 3,257 area chairs and 239 senior area chairs. The chairs matched each paper to three reviewers and used emergency assignments when needed. More than 95% of papers received at least three reviews. The report says it was still difficult to reassign outstanding reviews quickly and to apply integrity policies consistently across a committee of that size."
+        },
+        {
+          "type": "heading",
+          "text": "Review policy and the voluntary experiment"
+        },
+        {
+          "type": "paragraph",
+          "text": "The conference generally barred reviewers from using large language models during peer review to protect authors’ unpublished work and preserve independent assessments. Its approved experiment was an exception for authors who opted in and reviewers who volunteered. The chairs say 5,836 submissions and 4,700 reviewers participated, producing 11,115 reviews. Participating assignments were randomized across an unassisted review group and two forms of assistance. The December report describes the experiment’s design and participation."
+        },
+        {
+          "type": "paragraph",
+          "text": "Area chairs assessed review quality without knowing which group each review came from. The organizers said they were still analyzing those assessments, reviewer surveys and assistant interactions. The opt-in design also means the participants may differ from the broader reviewer and author populations."
+        },
+        {
+          "type": "heading",
+          "text": "Evaluations and datasets got a broader remit"
+        },
+        {
+          "type": "paragraph",
+          "text": "The renamed Evaluations & Datasets track received 3,757 valid submissions, compared with 2,064 for Datasets & Benchmarks in 2025, and accepted 970. The scope widened to cover evaluation methods, tooling and reproducibility. Organizers counted 771 submissions in evaluation methodology and metrics, about a fifth of the track’s total. Authors introducing datasets also had to include machine-readable information about provenance, limitations, potential bias and intended use."
+        },
+        {
+          "type": "paragraph",
+          "text": "The track kept its requirements for durable data hosting and structured documentation. It also offered templates and a validation tool so authors could check their dataset metadata before review."
+        },
+        {
+          "type": "paragraph",
+          "text": "The track’s chairs described a two-stage citation check. Automated tools flagged references, then chairs manually examined 518 papers with multiple flagged citations and invited authors to provide supporting evidence. They rejected 58 submissions after confirming two or more major citation problems. The report gives that count for the Evaluations & Datasets track. The number reflects confirmed cases under its policy and cannot establish how much writing used AI."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Position Paper track separately accepted 137 papers from 586 submissions it assessed, after withdrawals and desk rejections. The three reports show different kinds of demand on the same conference. For authors and reviewers, they also make visible which requirements were applied in each track and where organizers still struggled with reviewer workload, consistency and oversight."
+        }
+      ],
+      "sources": [
+        {
+          "label": "NeurIPS: main-track review report",
+          "url": "https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-main-track-review-process/"
+        },
+        {
+          "label": "NeurIPS: Evaluations & Datasets review report",
+          "url": "https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-evaluations-datasets-track/"
+        },
+        {
+          "label": "NeurIPS: Position Paper Track review report",
+          "url": "https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-position-paper-track/"
+        }
+      ]
+    },
+    {
+      "slug": "multiverse-ash-compressed-robot-policy-release",
+      "category": "Industry · Robotics",
+      "sortDate": "2026-12-04",
+      "dateLabel": "December 4, 2026",
+      "title": "Multiverse Computing releases smaller robot models that run on an 8 GB Jetson",
+      "summary": "Ash-Droid and Ash-Libero compress Physical Intelligence’s π0.5 and fine-tune it for different tasks. The developer reports lower inference memory and higher success rates on selected simulated manipulation tests.",
+      "image": {
+        "src": "ai-news/2026-12/images/ash-compact-robot-model.png",
+        "alt": "Multiverse Computing’s launch graphic for the Ash robot models.",
+        "caption": "Source: Multiverse Computing. The release artwork summarizes the developer’s measurements."
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Multiverse Computing introduced Ash-Droid and Ash-Libero on December 4, two smaller versions of Physical Intelligence’s π0.5 robot model. Both take camera images and a written instruction and return a short sequence of robot movements. The practical goal is to run that computation on a computer the robot can carry, while leaving memory and processing capacity for the rest of its control system."
+        },
+        {
+          "type": "paragraph",
+          "text": "The company reports that it reduced the original 3.62-billion-parameter checkpoint to 1.51 billion parameters for Ash-Droid and 1.46 billion for Ash-Libero. The corresponding weight files are 3.02 GB and 2.92 GB, down from 7.47 GB. Researchers retrained each compressed model to reproduce its larger teacher’s behavior, then fine-tuned the two versions on different data. Ash-Droid builds on a generalist checkpoint trained with recordings from physical robots. Ash-Libero specializes in simulated tabletop manipulation."
+        },
+        {
+          "type": "heading",
+          "text": "Training data explains much of the improvement"
+        },
+        {
+          "type": "paragraph",
+          "text": "On nine MolmoSpaces tasks, Ash-Droid completed an average of 30.8% of trials, compared with 20.5% for the original DROID checkpoint in the company’s tests. A full-size teacher with additional simulation training already scored 29.9%. Multiverse credits the choice of training data for most of the improvement over the original checkpoint. The compression result is that a model about two-fifths the size retained performance close to that stronger teacher in this test."
+        },
+        {
+          "type": "figure",
+          "src": "ai-news/2026-12/images/ash-molmospaces-results.png",
+          "alt": "A model-size and average task-success plot highlighting Ash-Droid and the original π0.5 on the MolmoSpaces benchmark.",
+          "caption": "Source: Multiverse Computing. The chart compares a selected set of models and reports the company’s nine-task mean."
+        },
+        {
+          "type": "paragraph",
+          "text": "The tabletop model tells a similar story. On LIBERO-PRO, where test scenes vary in objects, placement and other conditions, the original scored 53.7%. Compression and teacher-guided retraining alone produced 53.9%. Fine-tuning took that figure to 58.1%, with the biggest gains on changed environments and moved objects. All three figures come from the developer’s simulation tests."
+        },
+        {
+          "type": "heading",
+          "text": "What fits on the onboard computer"
+        },
+        {
+          "type": "paragraph",
+          "text": "On a desktop RTX 5080, the company reports that the DROID model’s peak memory under TensorRT fell from 7.0 GB to 3.3 GB, and median inference time fell from 53.6 to 25.7 milliseconds. Both were measured on a single input under the same test setup."
+        },
+        {
+          "type": "paragraph",
+          "text": "On an 8 GB Jetson Orin Nano Super, Multiverse measured median TensorRT inference times of 230 milliseconds for Ash-Droid and 221 milliseconds for Ash-Libero. These times cover one model decision returning a chunk of actions. They exclude the time it takes the robot to carry out the task. The original checkpoint ran out of memory under the company’s tested configuration. PyTorch’s team has reported running the original on the same board with a different software stack and a longer action chunk, so the two timing results are not directly comparable."
+        },
+        {
+          "type": "paragraph",
+          "text": "The public model cards describe the checkpoints and their intended settings. Both model repositories require accepting access conditions to download the files. The reported benchmarks quantify performance under specific conditions. Deployment on a physical robot still calls for tests of perception, delays and safe responses to unexpected objects or failed actions."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Multiverse Computing: Ash release, evaluation and hardware results",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+        },
+        {
+          "label": "Multiverse Computing: Ash-Droid model card",
+          "url": "https://huggingface.co/MultiverseComputingCAI/Ash-DROID"
+        },
+        {
+          "label": "Multiverse Computing: Ash-Libero model card",
+          "url": "https://huggingface.co/MultiverseComputingCAI/Ash-LIBERO"
+        },
+        {
+          "label": "PyTorch: running π0.5 with ExecuTorch and TensorRT",
+          "url": "https://pytorch.org/blog/executorch-tensorrt-pytorch-robot-policies-at-nvidia-tensorrt-speed/"
+        }
+      ]
+    },
+    {
+      "slug": "ditchley-dumfries-house-ai-principles",
+      "category": "Industry · AI Governance",
+      "sortDate": "2026-12-04",
+      "dateLabel": "December 4, 2026",
+      "title": "Ditchley publishes AI principles on independent testing, human accountability and work",
+      "summary": "The ten Dumfries House Principles call for testing high-risk systems before deployment, preserving the right to appeal consequential decisions to a person and protecting routes into early-career work.",
+      "image": {
+        "src": "ai-news/2026-12/images/dumfries-house-principles.jpg",
+        "alt": "Participants in the earlier AI summit at Dumfries House pose for a group photo.",
+        "caption": "Source: The Ditchley Foundation. Participants at the September summit that started the discussions."
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The Ditchley Foundation published the Dumfries House Principles on Artificial Intelligence on December 4. The ten principles grew out of a September meeting convened by King Charles III in Scotland and subsequent discussions facilitated by the foundation. The King hosted a reception at Buckingham Palace to mark their publication. Ditchley listed contributors from technology companies, civil society, universities, government and philanthropy."
+        },
+        {
+          "type": "paragraph",
+          "text": "The document pairs a case for using AI to advance scientific discovery and public services with a call for testing before deployment where the potential harm is severe or irreversible. It proposes shared standards that can evolve alongside the technology, supported by internal testing and independent evaluators. Ditchley describes these principles as a voluntary framework for the choices developers, institutions and governments face."
+        },
+        {
+          "type": "heading",
+          "text": "What meaningful human accountability would require"
+        },
+        {
+          "type": "paragraph",
+          "text": "The principles say people should be able to appeal highly consequential decisions in areas such as healthcare, justice and education to a person with authority to change the outcome. They also call for oversight when software moves into the physical world through robotics, vehicles and sensors. In those settings, they suggest comparing safety with the human activity a system would replace."
+        },
+        {
+          "type": "paragraph",
+          "text": "The text also asks that people be told when they are interacting with an AI system and when it creates something. It calls for particular protection against manipulation for children and vulnerable adults. The authors link these safeguards to people’s ability to understand when a system is shaping the choices in front of them."
+        },
+        {
+          "type": "paragraph",
+          "text": "The document places responsibility on both companies that develop systems and institutions that put them into use. A developer can disclose a model’s limits, for example, while a service provider controls who can dispute a decision based on its output. The framework leaves questions such as the required evidence, the evaluator’s access and the process for resolving appeals to the organizations and authorities that would implement it."
+        },
+        {
+          "type": "heading",
+          "text": "Entry-level work and the costs of infrastructure"
+        },
+        {
+          "type": "paragraph",
+          "text": "The principles call on employers, governments and philanthropy to invest in training and preserve the kinds of entry-level work through which people build experience. In education, they recommend developing skills people can use both with and independently of AI, with particular attention to groups that have had less access to education. These are priorities for managing changes in work, without a forecast of how many roles will be created or lost."
+        },
+        {
+          "type": "paragraph",
+          "text": "The authors say that communities hosting AI infrastructure should see tangible benefits from it. They also see growing demand for compute as an opportunity to invest in more sustainable energy systems."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ditchley also calls for decisions about AI infrastructure to account for energy, water, land and other environmental costs, with communities involved in those decisions. Publication gives participants a common statement of priorities. The practical decisions now sit with the organizations that would fund independent tests, establish an appeals process, invest in training or negotiate how infrastructure affects local communities."
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Ditchley Foundation: December 4 announcement",
+          "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai"
+        },
+        {
+          "label": "The Ditchley Foundation: full Dumfries House Principles",
+          "url": "https://theditchleyfoundation.my.salesforce.com/sfc/p/8d000001zOYI/a/Q500000AiZ5x/GHU2HtAmuE3rJMkrOG0qXJ367SdpOQnBhszEADYcLFs"
+        },
+        {
+          "label": "Dumfries House: the September summit and publication",
+          "url": "https://dumfries-house.org.uk/2026/12/04/the-dumfries-house-principles-on-artificial-intelligence-published/"
+        }
+      ]
+    },
+    {
+      "slug": "ibm-cofrnets-december-guide-and-colab",
+      "category": "Research · Model Architecture",
+      "sortDate": "2026-12-04",
+      "dateLabel": "December 4, 2026",
+      "title": "IBM publishes its CoFrNets research guide and adds a browser-based example",
+      "summary": "The guide shows researchers how to experiment with continued-fraction layers. November studies found that the layers can shrink several tested models, with results that depend on the baseline and task.",
+      "image": {
+        "src": "ai-news/2026-12/images/ibm-cofrnets-feedforward-figure.png",
+        "alt": "IBM’s diagram of a continued-fraction architecture that can replace feedforward modules in several language model designs.",
+        "caption": "Source: IBM researchers. Figure 1 from the November preprint on gated continued-fraction layers."
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "IBM Research published a guide to its CoFrNets code on December 4, explaining how to try several versions of a neural-network architecture inspired by continued fractions. The repository also added a Google Colab entry point for an interactive example that fits simple functions. The code’s initial release commit dates to November 30, and the findings discussed in the guide come from earlier papers."
+        },
+        {
+          "type": "paragraph",
+          "text": "CoFrNets are an option for the feedforward part of a model, which transforms the representation of each token between other processing steps. In many language-model architectures, a standard feedforward layer temporarily expands that representation before reducing it again. IBM’s researchers instead use a sequence of nested fractional operations to transform it without the same expansion. They studied this approach in dense models and in mixture-of-experts models, where only selected components are used for a token."
+        },
+        {
+          "type": "heading",
+          "text": "Why the layers were difficult to train"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fractions can generate extreme values when a denominator approaches zero. Earlier versions used a small floor and could require training the components in stages, complicating otherwise standard training setups. One November study uses logarithms and exponentials to implement the division step. Another changes how the denominators are parametrized, using a mathematical constraint to keep them away from problematic values."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the latter study, the team’s modified GPT-2 XL models had 985 million parameters versus 1.5 billion for its standard comparison. On WikiText-103, the modified model recorded perplexity of 16.13 versus 17.50 for the standard model when pretrained on OpenWebText. Lower perplexity means better text prediction on that evaluation. Comparisons trained on a different corpus were mixed across datasets."
+        },
+        {
+          "type": "heading",
+          "text": "Parameter savings depend on the comparison"
+        },
+        {
+          "type": "paragraph",
+          "text": "The repository includes a PyTorch implementation, a tabular classification example and a language-model example. This gives researchers several ways to test the layers before committing to a larger training run. The small language-model example can run on a CPU, while the repository’s GPT-2 training example needs GPUs."
+        },
+        {
+          "type": "paragraph",
+          "text": "The image-generation experiments show why the baseline matters. A modified diffusion model used 493 million parameters versus 678 million with the standard expanded feedforward layers. IBM also tested a standard model reduced to 493 million parameters. On the study’s image-distribution score, the continued-fraction version slightly improved upon the matched-size standard model, while the larger standard model scored best."
+        },
+        {
+          "type": "paragraph",
+          "text": "The throughput comparisons put the parameter counts in context. For the GPT-2 XL experiment, the modified model processed about 1.20 billion tokens per day, compared with 1.15 billion for the expanded standard model and 1.21 billion for the smaller standard model. Gains in model size and training speed need to be measured separately."
+        },
+        {
+          "type": "paragraph",
+          "text": "The public package gives researchers a way to inspect these tradeoffs and try alternative layers with their own data and hardware. The Colab example illustrates how the layers fit simple functions. The results for language and diffusion models come from the full training experiments, where the relevant questions are how much memory, training time and accuracy change together."
+        }
+      ],
+      "sources": [
+        {
+          "label": "IBM Research: December 4 CoFrNets guide",
+          "url": "https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets"
+        },
+        {
+          "label": "IBM: December 4 Colab integration",
+          "url": "https://github.com/IBM/CoFrNets/commit/a4ce7e06e87c"
+        },
+        {
+          "label": "Dhurandhar et al.: non-expanding gated continued-fraction layers",
+          "url": "https://arxiv.org/abs/2611.26835v1"
+        },
+        {
+          "label": "Pal et al.: spectral parametrization and language and image experiments",
+          "url": "https://arxiv.org/abs/2611.32041v1"
+        }
+      ]
+    },
+    {
       "slug": "ai2-molmo3-grounding-3d-open-release",
       "category": "Research · Spatial AI",
       "sortDate": "2026-12-03",
