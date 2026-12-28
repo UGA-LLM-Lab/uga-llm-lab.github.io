@@ -51,10 +51,15 @@ window.LLM_LAB_DATA = {
   ],
 
   home: {
-    summary: "We study large language models as a foundation for general intelligence, quantum computing as a path to scalable AI, and the human brain as a blueprint for learning and reasoning.",
+    summary: "We study large language models for reasoning and general intelligence, quantum AI for new learning architectures, and quantum computing for reliable, scalable processors.",
+    featuredPaper: {
+      title: "A Gyri-centric Quantum Brain Hypothesis",
+      summary: "This preprint proposes that certain folds in the cerebral cortex could serve as hubs in a quantum model of consciousness. It outlines an experiment to test the hypothesis.",
+      url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7774743"
+    },
     mission: [
       "Develop language-based intelligent systems that can reason across domains, learn from multimodal evidence, and collaborate with people.",
-      "Connect advances in AI, neuroscience, and quantum computing to research problems in science, medicine, education, and the humanities.",
+      "Connect advances in AI and quantum computing to research problems in science, medicine, education, and the humanities.",
       "Train researchers who can move between foundational methods and applications with measurable social value."
     ]
   },
@@ -114,6 +119,30 @@ window.LLM_LAB_DATA = {
   },
 
   news: [
+    {
+      date: "December 2026",
+      sortDate: "2026-12-17",
+      category: "Publication",
+      title: "3 papers accepted to ICLR 2027",
+      papers: [
+        {
+          title: "Co-adaptive Rule Routing and Constraining for Structured Knowledge Retrieval",
+          url: "https://openreview.net/forum?id=63b2JLGQOn"
+        },
+        {
+          title: "Where Does the Verbalizable Workspace Band Begin? An Audit of the Jacobian-Lens Instruments Across Open-Weight Families",
+          url: "https://openreview.net/forum?id=U9WMEU4Zac"
+        },
+        {
+          title: "DiffEqDiscoveryBench: Evaluating Differential Equation Discovery from Spatiotemporal Data",
+          url: "https://openreview.net/forum?id=n2DYZiI8gz"
+        }
+      ],
+      // Official artwork: https://iclr.cc/static/core/img/ICLR-logo.svg
+      image: "assets/images/news-iclr-2027.svg",
+      imageAlt: "ICLR conference logo",
+      imageDisplay: "logo"
+    },
     {
       date: "September 2026",
       sortDate: "2026-09-24",
@@ -884,10 +913,10 @@ window.LLM_LAB_DATA = {
       topics: ["Quantum NLP", "Hybrid architectures", "Quantum representation", "NISQ-aware learning"]
     },
     {
-      id: "area-brain-inspired-ai",
-      title: "Brain-inspired AI",
-      summary: "Computational principles from brain organization and neuroimaging as a foundation for more adaptive, generalizable, and interpretable AI systems.",
-      topics: ["Foundation models for fMRI", "Brain connectivity", "Neural computation", "General intelligence"]
+      id: "area-quantum-computing",
+      title: "Quantum Computing",
+      summary: "Characterizing quantum processors and developing error-correction methods for reliable quantum computation.",
+      topics: ["Hamiltonian learning", "Processor calibration", "Quantum error correction", "Lattice surgery"]
     }
   ],
 
@@ -1048,17 +1077,26 @@ window.LLM_LAB_DATA = {
       ]
     },
     {
-      id: "brain-inspired-ai",
-      label: "Brain-inspired AI",
+      id: "quantum-computing",
+      label: "Quantum Computing",
       items: [
         {
-          year: 2023,
-          month: "June",
-          monthNumber: 6,
-          title: "When Brain-inspired AI Meets AGI",
-          authors: "Lin Zhao, Lu Zhang, Zihao Wu, Yuzhong Chen, Haixing Dai, Xiaowei Yu, Zhengliang Liu, Tuo Zhang, Xintao Hu, Xi Jiang, Xiang Li, Dajiang Zhu, Dinggang Shen, Tianming Liu",
-          venue: "Meta-Radiology, 1(1), 100005",
-          url: "https://doi.org/10.1016/j.metrad.2023.100005"
+          year: 2026,
+          month: "December",
+          monthNumber: 12,
+          title: "Alpheus: Defects need not slow down lattice surgery",
+          authors: "Yi Pan, Wei Zhang, Isaac Lyngaas, Yingfeng Wang, Tianming Liu",
+          venue: "Research Square preprint",
+          url: "https://www.researchsquare.com/article/rs-12230688/v1"
+        },
+        {
+          year: 2026,
+          month: "November",
+          monthNumber: 11,
+          title: "Precision Limits of Hamiltonian Learning for Quantum Processors under Calibration Uncertainty",
+          authors: "Yi Pan, Meng Hsiu Tsai, Hanqi Jiang, Junhao Chen, Wei Zhang, Isaac Lyngaas, Yingfeng Wang, Tianming Liu",
+          venue: "Research Square preprint",
+          url: "https://www.researchsquare.com/article/rs-11695581/v1"
         }
       ]
     }
@@ -1113,7 +1151,7 @@ window.LLM_LAB_DATA = {
       tracks: [
         {
           title: "Internship",
-          description: "Projects may involve model development, experimental pipelines, data curation, evaluation, literature synthesis, or reproducibility across language, quantum, and brain-inspired AI. Interns may also participate in the lab's startup projects when the work and team needs align.",
+          description: "Projects may involve model development, experimental pipelines, data curation, evaluation, literature synthesis, or reproducibility in large language models, quantum AI, and quantum computing. Interns may also participate in the lab's startup projects when the work and team needs align.",
           points: ["Open to master's students at UGA and other universities", "Strong programming and research communication", "Relevant coursework or project portfolio", "Clear alignment with an active research area", "The lab currently does not provide financial support for master's students"]
         },
         {
@@ -1143,7 +1181,7 @@ window.LLM_LAB_DATA = {
         {
           title: "Research Fit",
           description: "We are interested in students who want to develop foundational methods while remaining attentive to evaluation, scientific rigor, and real-world impact. Ph.D. students also participate in the lab's startup projects as part of translating research into practice.",
-          points: ["Large language models and agent systems", "Quantum and hybrid quantum-classical AI", "Brain-inspired learning and neuroimaging", "AI for medicine, science, and education"]
+          points: ["Large language models and agent systems", "Quantum and hybrid quantum-classical AI", "Quantum computing and error correction", "AI for medicine, science, and education"]
         },
         {
           title: "How to Contact Us",

@@ -168,10 +168,21 @@
 
   function renderHome() {
     const summary = document.querySelector("[data-home-summary]");
+    const featured = document.querySelector("[data-home-featured]");
     const mission = document.querySelector("[data-home-mission]");
     const focus = document.querySelector("[data-home-focus]");
     const socials = document.querySelector("[data-home-socials]");
+    const paper = data.home.featuredPaper;
     if (summary) summary.textContent = data.home.summary;
+    if (featured && paper) featured.innerHTML = `
+      <section class="featured-paper" aria-labelledby="featured-paper-title">
+        <div class="featured-paper__copy">
+          <p class="featured-paper__label">Featured Research</p>
+          <h2 id="featured-paper-title">${escapeHtml(paper.title)}</h2>
+          <p class="featured-paper__summary">${escapeHtml(paper.summary)}</p>
+        </div>
+        <a class="button" href="${escapeHtml(paper.url)}"${externalAttributes(paper.url)}>Read the preprint on SSRN</a>
+      </section>`;
     if (mission) mission.innerHTML = data.home.mission.map((item) => `<li>${escapeHtml(item)}</li>`).join("");
     if (focus) focus.innerHTML = data.researchAreas.map((area) => `<li><a href="research.html#${escapeHtml(area.id)}">${escapeHtml(area.title)} <span>→</span></a></li>`).join("");
     if (socials) socials.innerHTML = `
@@ -183,6 +194,7 @@
     if (!mount) return;
 
     const news = [...data.news].sort((a, b) => b.sortDate.localeCompare(a.sortDate));
+    const paperList = new Intl.ListFormat("en");
     mount.innerHTML = news.map((item) => {
       const title = item.url
         ? `<a href="${escapeHtml(item.url)}"${externalAttributes(item.url)}>${escapeHtml(item.title)}</a>`
@@ -191,11 +203,20 @@
       const image = item.image
         ? `<div class="news-item__image${isLogo ? " news-item__image--logo" : ""}"><img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.imageAlt || "")}"></div>`
         : "";
+      let excerpt = escapeHtml(item.excerpt || "");
+      if (item.papers?.length) {
+        const paperTitles = item.papers.map((paper) => {
+          const name = escapeHtml(paper.title);
+          return paper.url ? `“<a href="${escapeHtml(paper.url)}"${externalAttributes(paper.url)}>${name}</a>”` : `“${name}”`;
+        });
+        const intro = paperTitles.length === 1 ? "The accepted paper is" : "The accepted papers are";
+        excerpt = `${intro} ${paperList.format(paperTitles)}.`;
+      }
       return `
         <article class="news-item${item.image ? " has-image" : ""}${isLogo ? " has-logo" : ""}" data-reveal>
           <div class="news-item__date"><time>${escapeHtml(item.date)}</time><span>${escapeHtml(item.category)}</span></div>
           ${image}
-          <div class="news-item__body"><h3>${title}</h3>${item.excerpt ? `<p>${escapeHtml(item.excerpt)}</p>` : ""}</div>
+          <div class="news-item__body"><h3>${title}</h3>${excerpt ? `<p>${excerpt}</p>` : ""}</div>
         </article>`;
     }).join("");
   }

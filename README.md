@@ -1,6 +1,6 @@
 # UGA LLM Lab Website
 
-This repository hosts the official website of the UGA LLM Lab at the University of Georgia. Led by Professor Tianming Liu, our lab studies large language models, quantum AI, brain-inspired intelligence, and AI applications in biomedicine and education.
+This repository hosts the official website of the UGA LLM Lab at the University of Georgia. Led by Professor Tianming Liu, our lab studies large language models, quantum AI, quantum computing, and AI applications in biomedicine and education.
 
 ## Updating website content
 

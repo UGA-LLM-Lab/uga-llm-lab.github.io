@@ -707,6 +707,45 @@ a:focus-visible {
   font-size: 0.98rem;
 }
 
+.featured-paper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 26px;
+  margin-top: 24px;
+  padding: clamp(16px, 3vw, 24px);
+  background: var(--paper-red);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--uga-red);
+}
+
+.featured-paper__copy {
+  flex: 1 1 30rem;
+  min-width: 0;
+}
+
+.featured-paper__label {
+  margin-bottom: 6px;
+  color: var(--uga-red-dark);
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.featured-paper h2 {
+  margin-bottom: 8px;
+  font-family: var(--serif);
+  font-size: clamp(1.3rem, 2.7vw, 1.85rem);
+}
+
+.featured-paper__summary {
+  margin-bottom: 0;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
 .mission-grid {
   display: grid;
   grid-template-columns: minmax(250px, 0.7fr) minmax(0, 1.3fr);
